@@ -1,7 +1,8 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
 [build]
-  command = ""
-  publish = "."
+  command = "mkdir -p dist && cp index.html script.js styles.css favicon.ico robots.txt sitemap.xml site.webmanifest dist/"
+  publish = "dist"
   functions = "netlify/functions"
 
 [build.environment]
-  NODE_VERSION = "18"
+  NODE_VERSION = "22"

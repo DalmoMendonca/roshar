@@ -1,13 +1,6 @@
-exports.handler = async (event, context) => {
-  return {
-    statusCode: 200,
-    headers: {
-      'Access-Control-Allow-Origin': '*',
-      'Access-Control-Allow-Headers': 'Content-Type',
-      'Access-Control-Allow-Methods': 'GET, POST, OPTIONS'
-    },
-    body: JSON.stringify({
-      apiKey: process.env.OPENAI_API_KEY || ''
-    })
-  };
-};
+// Retired: never return provider credentials to a browser.
+exports.handler = async () => ({
+  statusCode: 410,
+  headers: {'Content-Type': 'application/json', 'Cache-Control': 'no-store, max-age=0'},
+  body: JSON.stringify({error: 'Endpoint retired for security maintenance.'})
+});

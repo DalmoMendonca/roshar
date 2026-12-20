@@ -1,5 +1,7 @@
 # Roshar Character Creator
 
+**Security maintenance:** AI generation is paused. Never add keys to browser config, static assets, or public endpoints. Rotate the previously exposed OpenAI key. Restore only using an authenticated, validated, rate-limited server function with a dedicated secret. Manual editing and PDF export remain available.
+
 > **AI-Powered Character Generation for Brandon Sanderson's Cosmere RPG**
 
 A simple web application that leverages gen AI technology to create lore-accurate character profiles for tabletop RPG campaigns set in the world of Roshar from *The Stormlight Archive*.

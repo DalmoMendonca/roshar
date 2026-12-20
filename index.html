@@ -9,20 +9,6 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap"
         rel="stylesheet">
-    <script>
-        // Dynamically load config.js only if it exists (for local development)
-        fetch('config.js')
-            .then(response => {
-                if (response.ok) {
-                    const script = document.createElement('script');
-                    script.src = 'config.js';
-                    document.head.appendChild(script);
-                }
-            })
-            .catch(() => {
-                // config.js doesn't exist, that's fine for production
-            });
-    </script>
 </head>
 
 <body>
@@ -356,8 +342,9 @@
         </div>
 
         <div class="actions">
-            <button id="generateBio" class="btn btn-primary">Generate Bio</button>
-            <button id="generateImage" class="btn btn-primary" style="display: none;">Generate Image</button>
+            <p role="status" class="help-text">AI generation is temporarily paused for security maintenance. You can still edit your character and export a PDF.</p>
+            <button id="generateBio" class="btn btn-primary" disabled>Generate Bio (paused)</button>
+            <button id="generateImage" disabled class="btn btn-primary" style="display: none;">Generate Image</button>
             <button id="downloadBio" class="btn btn-primary" style="display: none;">Download Bio</button>
         </div>
 
@@ -381,7 +368,7 @@
                         <input type="file" id="referenceImage" accept="image/*">
                         <small>Upload a photo to make the character resemble this person</small>
                     </div>
-                    <button id="refineImage" class="btn btn-secondary">Refine Image</button>
+                    <button id="refineImage" disabled class="btn btn-secondary">Refine Image</button>
                 </div>
             </div>
         </div>
@@ -419,7 +406,7 @@
     </div>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
-    <script src="script.js?v=12"></script>
+    <script src="script.js?v=security-20261220"></script>
 </body>
 
 </html>

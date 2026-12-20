@@ -6,3 +6,6 @@ node_modules/
 deploy.md
 reference
 .vscode
+.env.*
+dist/
+.netlify/
